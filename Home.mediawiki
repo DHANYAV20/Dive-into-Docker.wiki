@@ -1,0 +1,13 @@
+Welcome to the Dive-into-Docker wiki!
+
+
+Dockers help companies to scale their product or business or service with any hassle.
+their using upcloud
+
+
+select the server in Singapore
+check the core 
+don't want to see CPU
+128 GB memory - 128/32 = 4 core
+
+ 
